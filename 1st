@@ -1,359 +1,389 @@
-00:00:00,080 --> 00:00:01,300 [Speaker 0]
-Hi, hi Rajesh. So, 
+00:00:00,100 --> 00:00:00,440 [Speaker 0]
+Hey. 
 
-00:00:02,720 --> 00:00:09,040 [Speaker 0]
-uh, one thing. So I pasted, uh, the table on a new sheet 
+00:00:01,480 --> 00:00:05,640 [Speaker 0]
+Uh, let me share my screen. I just met with them. 
 
-00:00:11,920 --> 00:00:12,740 [Speaker 0]
-in the Excel file. 
+00:00:06,240 --> 00:00:06,600 [Speaker 1]
+Oh, okay. 
 
-00:00:15,980 --> 00:00:17,200 [Speaker 1]
-Where, where did you paste the new table? 
+00:00:06,600 --> 00:00:17,200 [Speaker 0]
+Uh, one quick change here would be penetration would be only customers for lending, which means that it needs to be divided by, uh, 
 
-00:00:18,220 --> 00:00:19,000 [Speaker 0]
+00:00:19,060 --> 00:00:19,540 [Speaker 0]
+current 
+
+00:00:20,960 --> 00:00:24,020 [Speaker 0]
+lending customers divided by, 
+
+00:00:25,360 --> 00:00:25,600 [Speaker 0]
+uh, 
+
+00:00:28,220 --> 00:00:28,900 [Speaker 0]
+current 
+
+00:00:31,600 --> 00:00:33,500 [Speaker 0]
+card customers, 
+
+00:00:34,560 --> 00:00:37,860 [Speaker 0]
+because we cannot sell BLOC to anyone else. 
+
+00:00:38,900 --> 00:00:46,620 [Speaker 1]
+Oh, okay. So current lending customers. So previously we have this view, one which we initially created. 
+
+00:00:46,640 --> 00:00:47,300 [Speaker 0]
 Mm-hmm. 
 
-00:00:19,020 --> 00:00:20,360 [Speaker 1]
-In that Excel only, right? 
+00:00:47,580 --> 00:00:49,000 [Speaker 1]
+So then we were taking like 
 
-00:00:20,460 --> 00:00:21,440 [Speaker 0]
-Yeah, in the same Excel. 
+00:00:50,180 --> 00:01:00,500 [Speaker 1]
+lending customers within only like people who have the card, uh, within the active card contribution that, uh, we had. So then that would be the number, I guess. So... 
 
-00:00:29,280 --> 00:00:29,440 [Speaker 1]
-Okay. 
+00:01:00,560 --> 00:01:03,660 [Speaker 0]
+Oh, I think it's just about these are the active customers, right? 
 
-00:00:29,440 --> 00:00:31,760 [Speaker 0]
-The sheet one is that, see, that. 
+00:01:03,880 --> 00:01:04,879 [Speaker 1]
+Okay. Yeah. 
 
-00:00:34,460 --> 00:00:35,200 [Speaker 1]
-Yeah, I got it. 
+00:01:05,640 --> 00:01:07,540 [Speaker 0]
+And these are your total customers today. 
 
-00:00:35,920 --> 00:00:36,140 [Speaker 0]
-Yeah. 
+00:01:07,900 --> 00:01:08,040 [Speaker 1]
+Mm-hmm. 
 
-00:00:39,600 --> 00:00:44,660 [Speaker 0]
-You see the 475 capital intensive, I'm getting revenue per customer 475. 
+00:01:08,040 --> 00:01:12,580 [Speaker 0]
+So it's just like the penetration would be this divided by this. So I'll create it. That's okay. 
 
-00:00:47,460 --> 00:00:49,400 [Speaker 0]
-For, uh, talent intensive is more. 
+00:01:13,160 --> 00:01:13,360 [Speaker 1]
+Oh. 
 
-00:00:51,580 --> 00:00:53,860 [Speaker 1]
-That's a probability maybe for banking. 
+00:01:13,360 --> 00:01:21,900 [Speaker 0]
+This is your data, right? This is your final data, right? Okay. So, so brand new. So this is nothing but 
 
-00:00:54,120 --> 00:00:54,240 [Speaker 0]
-Yeah. 
+00:01:23,840 --> 00:01:25,160 [Speaker 0]
+equal to 
 
-00:00:56,880 --> 00:00:57,200 [Speaker 1]
+00:01:26,740 --> 00:01:28,640 [Speaker 0]
+this divided by 
+
+00:01:33,420 --> 00:01:37,300 [Speaker 0]
+this. And I'll make a F4 like this. Okay? 
+
+00:01:38,880 --> 00:01:39,040 [Speaker 0]
+Huh? 
+
+00:01:40,160 --> 00:01:40,520 [Speaker 0]
+Sahi hai na? 
+
+00:01:40,960 --> 00:01:45,420 [Speaker 1]
+Oh, one second. Sorry, I'm not seeing. I was seeing the numbers if like... Okay. Yeah. 
+
+00:01:46,160 --> 00:01:46,440 [Speaker 0]
 Right. 
 
-00:01:02,220 --> 00:01:04,200 [Speaker 1]
-You only have 44 iClicks. 
+00:01:47,460 --> 00:01:48,560 [Speaker 1]
+One percent. Okay. 
 
-00:01:05,519 --> 00:01:05,720 [Speaker 0]
+00:01:50,040 --> 00:01:50,280 [Speaker 0]
+Done. 
+
+00:01:53,760 --> 00:01:57,380 [Speaker 0]
+Let's see this. So if I go to this sheet, 
+
+00:01:58,920 --> 00:02:04,040 [Speaker 0]
+how do I check the formula? Uh, this is K49 divided by E52. 
+
+00:02:04,660 --> 00:02:05,360 [Speaker 1]
+Mm-hmm. 
+
+00:02:05,380 --> 00:02:07,640 [Speaker 0]
+K49. Okay. 
+
+00:02:09,000 --> 00:02:11,840 [Speaker 0]
+K49 divided by 52. Okay, done. That's good, right? 
+
+00:02:12,040 --> 00:02:12,400 [Speaker 1]
+Mm-hmm. 
+
+00:02:12,400 --> 00:02:13,860 [Speaker 0]
+Four rows. Okay, done. 
+
+00:02:13,860 --> 00:02:14,220 [Speaker 1]
+Mm-hmm. 
+
+00:02:15,900 --> 00:02:18,240 [Speaker 0]
+Right. So this becomes that, right? 
+
+00:02:18,240 --> 00:02:18,620 [Speaker 1]
+Mm-hmm. 
+
+00:02:18,620 --> 00:02:22,180 [Speaker 0]
+So total number of customers is a prospect. Okay. 
+
+00:02:22,300 --> 00:02:22,380 [Speaker 1]
+Mm-hmm. 
+
+00:02:26,100 --> 00:02:28,420 [Speaker 0]
+From recent campaigns who received... 
+
+00:02:34,220 --> 00:02:34,780 [Speaker 0]
+Okay, done. 
+
+00:02:35,100 --> 00:02:35,660 [Speaker 1]
+Mm-hmm. 
+
+00:02:35,660 --> 00:02:36,640 [Speaker 0]
+I think this looks good, right? 
+
+00:02:36,920 --> 00:02:37,520 [Speaker 1]
+Mm-hmm. Yeah. 
+
+00:02:38,280 --> 00:02:38,580 [Speaker 0]
+Sure. 
+
+00:02:52,920 --> 00:02:56,800 [Speaker 1]
+So the all numbers makes, uh, like all... Are they aligned with that, whatever we have? 
+
+00:02:58,360 --> 00:02:59,500 [Speaker 0]
+I've not shown them the number. 
+
+00:02:59,740 --> 00:03:00,180 [Speaker 1]
+Oh, okay. 
+
+00:03:00,180 --> 00:03:01,340 [Speaker 0]
+I told them I'll send you. 
+
+00:03:01,740 --> 00:03:02,160 [Speaker 1]
+Okay. 
+
+00:03:02,160 --> 00:03:11,320 [Speaker 0]
+Uh, I just told them like, "You show me your numbers." [laughing] Like, why to share any numbers? Like that's, uh, like let them... 
+
+00:03:12,580 --> 00:03:18,460 [Speaker 0]
+The point is like I don't like this kind of work. This is like stupid work. Like, 
+
+00:03:20,440 --> 00:03:21,540 [Speaker 0]
+firstly, it's not accurate. 
+
+00:03:21,780 --> 00:03:22,720 [Speaker 1]
+Yeah. [laughing] 
+
+00:03:22,720 --> 00:03:48,260 [Speaker 0]
+So now I'm sharing it with someone who will go and share it with someone else, which is higher up. And I know it's not accurate. Like it's not... I'm not saying it's not, uh, wrong, uh, accurate in the lens of like, uh, the numbers are wrong, like revenue is correct. It's not accurate in terms of like, how do you define prospect, right? How do you target customers or bank? I, I won't restrict anyone to take a banking product, right? 
+
+00:03:48,740 --> 00:03:48,780 [Speaker 1]
 Yeah. 
 
-00:01:09,740 --> 00:01:10,580 [Speaker 1]
-Well, this is 
+00:03:48,780 --> 00:03:50,600 [Speaker 0]
+But we don't target so many people. 
 
-00:01:11,680 --> 00:01:13,340 [Speaker 1]
-what I'm not able to understand. 
-
-00:01:13,680 --> 00:01:14,000 [Speaker 0]
-Mm-hmm. 
-
-00:01:19,240 --> 00:01:23,820 [Speaker 0]
-So it's just saying like total, it is like total error like, uh, one second. 
-
-00:01:26,700 --> 00:01:32,740 [Speaker 0]
-3, 318 distinct, uh, from the BCS source, it is 318 distinct customer IDs, but 
-
-00:01:34,080 --> 00:01:39,520 [Speaker 0]
-number active card iClicks with active BCS. So for the, uh, iClicks we had 
-
-00:01:40,780 --> 00:01:41,320 [Speaker 0]
-initially. 
-
-00:01:41,880 --> 00:01:41,920 [Speaker 1]
-Yeah. 
-
-00:01:41,920 --> 00:01:48,580 [Speaker 0]
-So out of this 187K we are getting. So out of 318, the map-- the iClicks that are matching or mapping 
-
-00:01:49,740 --> 00:01:51,420 [Speaker 0]
-we have, it's like 187K. 
-
-00:01:56,920 --> 00:01:59,000 [Speaker 1]
-Oh, I got it. So basically... 
-
-00:02:06,040 --> 00:02:06,040 [Speaker 0]
-Mm-hmm. 
-
-00:02:06,040 --> 00:02:07,520 [Speaker 1]
-I got it, what you're saying. 
-
-00:02:11,120 --> 00:02:11,340 [Speaker 0]
-Mm-hmm. 
-
-00:02:11,340 --> 00:02:12,560 [Speaker 1]
-There are 318. 
-
-00:02:12,840 --> 00:02:13,200 [Speaker 0]
-Mm-hmm. 
-
-00:02:18,520 --> 00:02:22,660 [Speaker 1]
-And 187K is matching. So basically 123, 
-
-00:02:24,020 --> 00:02:25,380 [Speaker 1]
-141K. 
-
-00:02:25,580 --> 00:02:25,820 [Speaker 0]
-Mm-hmm. 
-
-00:02:26,500 --> 00:02:30,480 [Speaker 1]
-They're not having any card relationship. They're only having banking relationship, right? 
-
-00:02:30,500 --> 00:02:31,120 [Speaker 0]
-Yeah, yeah. 
-
-00:02:43,920 --> 00:02:46,160 [Speaker 1]
-And for them, we will not have this 
-
-00:02:47,440 --> 00:02:48,420 [Speaker 1]
-tag of 
-
-00:02:50,060 --> 00:02:52,760 [Speaker 1]
-employee count and industry you don't have for them, right? 
-
-00:02:52,920 --> 00:02:53,180 [Speaker 0]
+00:03:50,920 --> 00:03:51,280 [Speaker 1]
 Yes. 
 
-00:02:59,400 --> 00:03:02,000 [Speaker 1]
-Because we have only pulled up at customers. 
+00:03:51,300 --> 00:03:54,020 [Speaker 0]
+So your penetration is still on the number of prospect. 
 
-00:03:30,560 --> 00:03:30,760 [Speaker 0]
+00:03:54,480 --> 00:03:54,700 [Speaker 1]
 Mm-hmm. 
 
-00:03:30,760 --> 00:03:33,020 [Speaker 1]
-This will then need to update for both 
+00:03:54,720 --> 00:03:57,680 [Speaker 0]
+But you don't even, you know, matlab reach out to them. 
 
-00:03:35,980 --> 00:03:36,800 [Speaker 1]
-banking. 
+00:03:57,680 --> 00:03:57,980 [Speaker 1]
+Yes, yes. 
 
-00:03:38,280 --> 00:03:41,560 [Speaker 1]
-So how did you do? You had the customer, you first mapped the iClicks. 
+00:03:57,980 --> 00:04:02,300 [Speaker 0]
+So is this penetration actually correct or no? I don't know. Like... 
 
-00:03:41,940 --> 00:03:42,180 [Speaker 0]
-Yes. 
+00:04:02,660 --> 00:04:03,160 [Speaker 1]
+Mm-hmm. 
 
-00:03:42,920 --> 00:03:43,180 [Speaker 1]
+00:04:03,160 --> 00:04:03,420 [Speaker 0]
+So... 
+
+00:04:05,360 --> 00:04:13,440 [Speaker 0]
+Okay, this is good. Can you do this, right? So what, uh, so I just, uh, spoke to Anju. So she was saying that we need to send a note to Ashish on Bain segmentation. 
+
+00:04:14,480 --> 00:04:14,700 [Speaker 1]
+Okay. 
+
+00:04:15,000 --> 00:04:16,420 [Speaker 0]
+Right? Can you draft a note? 
+
+00:04:17,019 --> 00:04:17,120 [Speaker 1]
+Okay. 
+
+00:04:17,120 --> 00:04:18,779 [Speaker 0]
+This, this is the table that we should use. 
+
+00:04:19,000 --> 00:04:19,140 [Speaker 1]
+Okay. 
+
+00:04:19,140 --> 00:04:19,320 [Speaker 0]
 Right? 
 
-00:03:43,520 --> 00:03:43,680 [Speaker 0]
+00:04:19,420 --> 00:04:22,140 [Speaker 1]
+Can you share this sheet with me? I don't think... Do you have it? 
+
+00:04:23,140 --> 00:04:25,700 [Speaker 0]
+Yeah, you should have it. This, you're on this sheet. This one. 
+
+00:04:26,540 --> 00:04:26,800 [Speaker 1]
+Okay. 
+
+00:04:26,980 --> 00:04:32,940 [Speaker 0]
+Final view. Yeah. So let me copy. This is the same Bain_analysis. 
+
+00:04:34,480 --> 00:04:36,060 [Speaker 0]
+How do I... Why it's not copying? 
+
+00:04:38,680 --> 00:04:39,740 [Speaker 0]
+It's this one. 
+
+00:04:47,740 --> 00:04:49,200 [Speaker 0]
+Rajesh and Hima. 
+
+00:04:52,120 --> 00:04:53,500 [Speaker 0]
+Yeah, this is the file, Hima. 
+
+00:04:54,000 --> 00:04:55,760 [Speaker 1]
+Okay. 
+
+00:04:55,760 --> 00:05:01,700 [Speaker 0]
+This is the file. So what, uh, what mail you will write is, uh, one is like, uh, 
+
+00:05:04,100 --> 00:05:06,540 [Speaker 0]
+uh, background, right? 
+
+00:05:07,620 --> 00:05:08,380 [Speaker 0]
+Background 
+
+00:05:09,740 --> 00:05:12,040 [Speaker 0]
+on the segments, right? 
+
+00:05:12,380 --> 00:05:12,580 [Speaker 1]
+Okay. 
+
+00:05:13,560 --> 00:05:16,280 [Speaker 0]
+Right? And then, uh, 
+
+00:05:17,680 --> 00:05:19,920 [Speaker 0]
+what... Then, then your table summary, right? 
+
+00:05:20,140 --> 00:05:20,380 [Speaker 1]
+Mm-hmm. 
+
+00:05:23,340 --> 00:05:29,520 [Speaker 0]
+And then your list of like some assumptions that you have, like the major ones, not all. Right? 
+
+00:05:30,280 --> 00:05:30,320 [Speaker 1]
+Okay. 
+
+00:05:30,320 --> 00:05:57,720 [Speaker 0]
+Right? Uh, background on segment should be very, like, uh, very basic kind of a thing. I think, uh, a couple of mails I forwarded you, right, where they have written the definition. It's like, it's just like, uh, Hash is part of the Bain analysis, uh, based on the survey for small market. They have identified those four segments and we, uh, and requested us to perform an analysis for creating the response rate and value stake index- 
+
+00:05:58,180 --> 00:05:58,260 [Speaker 1]
 Yeah. 
 
-00:03:46,260 --> 00:03:48,660 [Speaker 1]
-And then you mapped it with our active ID base. 
+00:05:58,260 --> 00:06:03,860 [Speaker 0]
+-at a card banking and lending product. For the same, we have, uh, created the below view. 
 
-00:03:48,680 --> 00:03:49,420 [Speaker 0]
-Correct, yes. 
-
-00:03:51,860 --> 00:03:54,400 [Speaker 1]
-And same for K-log also, right? 
-
-00:03:54,560 --> 00:03:55,120 [Speaker 0]
-Mm-hmm, yeah. 
-
-00:04:07,200 --> 00:04:13,200 [Speaker 1]
-I got it. So that's how our number is almost 50% in that 44K. 
-
-00:04:13,200 --> 00:04:13,200 [Speaker 0]
+00:06:04,220 --> 00:06:04,540 [Speaker 1]
 Mm-hmm. 
 
-00:04:14,440 --> 00:04:26,340 [Speaker 1]
-It should be around and even for the previous table. [keyboard clacking] So in card, we are not losing anything. 
+00:06:04,560 --> 00:06:13,800 [Speaker 0]
+Again, this is based on the actual data, like, uh, the, uh, and the assumptions are as below. Like the key assumptions include, uh, XYZ, jo bhi hai. Right? 
 
-00:04:26,800 --> 00:04:27,160 [Speaker 0]
-Mm-hmm. 
+00:06:14,960 --> 00:06:20,320 [Speaker 0]
+Theek hai. I think that should be good. And then for any further details, the, uh, 
 
-00:04:32,360 --> 00:05:33,740 [Speaker 1]
-But here we are losing. [keyboard clacking] Okay, let's look at what you have done for revenue. 
+00:06:21,540 --> 00:06:24,020 [Speaker 0]
+Excel is here. Like you can attach the link. 
 
-00:05:34,240 --> 00:05:34,540 [Speaker 0]
-Mm-hmm. 
+00:06:24,280 --> 00:06:24,720 [Speaker 1]
+Okay. Sure. 
 
-00:05:34,540 --> 00:05:37,540 [Speaker 1]
-So you've taken last 12 months customers- 
+00:06:24,720 --> 00:06:26,380 [Speaker 0]
+Link, link in the... Right? 
 
-00:05:37,760 --> 00:05:37,880 [Speaker 0]
-Mm-hmm. 
-
-00:05:37,880 --> 00:05:41,060 [Speaker 1]
--and the days which you had, what does they have as 30-day balance. 
-
-00:05:41,360 --> 00:05:41,580 [Speaker 0]
-Mm-hmm. 
-
-00:05:46,780 --> 00:05:48,860 [Speaker 1]
-Based on that, you have taken... 
-
-00:05:54,220 --> 00:06:09,276 [Speaker 1]
-So you did this. 
-
-00:06:09,276 --> 00:06:09,756 [Speaker 1]
-percent. 
-
-00:06:10,756 --> 00:06:10,856 [Speaker 0]
-Hmm. 
-
-00:06:11,076 --> 00:06:12,096 [Speaker 1]
-Probably it's okay. 
-
-00:06:19,016 --> 00:06:19,156 [Speaker 1]
+00:06:26,760 --> 00:06:27,260 [Speaker 1]
 Yeah. 
 
-00:06:24,596 --> 00:06:50,036 [Speaker 1]
-Okay, so this is fine. Let's put this. [coughing] Now, if you need to update this banking- 
+00:06:27,260 --> 00:06:28,380 [Speaker 0]
+So can you draft? 
 
-00:06:51,436 --> 00:06:51,876 [Speaker 0]
-Mm-hmm. 
+00:06:28,660 --> 00:06:29,120 [Speaker 1]
+Yes, yes, sure. 
 
-00:06:51,876 --> 00:06:54,296 [Speaker 1]
--and lending- 
+00:06:29,120 --> 00:06:30,700 [Speaker 0]
+Share once? Okay, cool. 
 
-00:06:55,016 --> 00:06:55,276 [Speaker 0]
-Mm-hmm. 
+00:06:31,740 --> 00:06:35,160 [Speaker 0]
+Okay. Can you draft and share with me and then I'll, like, we can then- 
 
-00:06:55,276 --> 00:06:57,996 [Speaker 1]
--at iClick level, 
-
-00:06:59,216 --> 00:07:01,856 [Speaker 1]
-right? Uh, you will have to pull the 
-
-00:07:03,176 --> 00:07:06,296 [Speaker 1]
-employee count and industry of these iClicks, right? 
-
-00:07:06,536 --> 00:07:06,796 [Speaker 0]
+00:06:35,540 --> 00:06:35,880 [Speaker 1]
 Yes. 
 
-00:07:14,356 --> 00:07:18,256 [Speaker 1]
-Got it. Yeah. Uh, can you try that? Like, if you can do that today? 
+00:06:35,880 --> 00:06:36,880 [Speaker 0]
+-ask Anju. Okay? 
 
-00:07:19,076 --> 00:07:19,516 [Speaker 0]
-Mm-hmm. 
-
-00:07:19,536 --> 00:07:24,456 [Speaker 1]
-Probably create a new sheet and you can look at the numbers there. Or we can discuss this today with our team. 
-
-00:07:24,876 --> 00:07:25,116 [Speaker 0]
+00:06:37,440 --> 00:06:37,480 [Speaker 1]
 Okay. 
 
-00:07:25,636 --> 00:07:26,056 [Speaker 1]
-Actually, 
+00:06:37,480 --> 00:06:40,120 [Speaker 0]
+And what, what does this mean? So read this. So 
 
-00:07:27,476 --> 00:07:30,276 [Speaker 1]
-right, we will say that, uh, at present we only consider the act-- 
+00:06:43,540 --> 00:06:44,060 [Speaker 0]
+you're saying- 
 
-00:07:31,856 --> 00:07:34,656 [Speaker 1]
-uh, based on the active customers, but like- 
+00:06:44,320 --> 00:06:44,700 [Speaker 1]
+Mm-hmm. 
 
-00:07:35,056 --> 00:07:35,416 [Speaker 0]
-With current- 
+00:06:44,700 --> 00:06:57,600 [Speaker 0]
+-so in the meeting, I'm like, Anju, we need to create the index by X and 0.5X and so on. What... So I, I felt that what she was saying is like we have created it in the values of hundreds. 
 
-00:07:35,416 --> 00:07:36,736 [Speaker 1]
--that we are running the code. 
+00:06:57,700 --> 00:06:58,180 [Speaker 1]
+Mm-hmm. 
 
-00:07:37,776 --> 00:07:37,836 [Speaker 0]
-Yeah. 
+00:06:58,200 --> 00:06:59,960 [Speaker 0]
+Can you just make it in the values of X? 
 
-00:07:37,836 --> 00:07:38,816 [Speaker 1]
-Yeah, with product active. 
+00:06:59,960 --> 00:07:00,260 [Speaker 1]
+Yes, yes. 
 
-00:07:40,276 --> 00:07:41,496 [Speaker 0]
-Okay, I'll do that. 
+00:07:00,260 --> 00:07:02,500 [Speaker 0]
+Like, like this. That's the only thing, right? 
 
-00:07:41,656 --> 00:07:42,836 [Speaker 1]
-And then- 
-
-00:07:42,836 --> 00:07:44,816 [Speaker 0]
-So it's the same date range and everything, right? 
-
-00:07:46,376 --> 00:07:47,676 [Speaker 1]
-Yeah, yeah, everything is the same. 
-
-00:07:47,916 --> 00:07:48,496 [Speaker 0]
-Mm-hmm. Okay. 
-
-00:07:48,736 --> 00:07:53,736 [Speaker 1]
-It's just that the starting base, like for here you are starting with towards active customers, here it will be 
-
-00:07:55,056 --> 00:07:56,296 [Speaker 1]
-active banking clients. 
-
-00:07:56,396 --> 00:08:00,716 [Speaker 0]
-Yeah. Then I'll create two separate tables for banking and lending, then we'll see what the numbers will be. 
-
-00:08:02,256 --> 00:08:02,556 [Speaker 1]
+00:07:02,540 --> 00:07:03,040 [Speaker 1]
 Yeah, yeah. 
 
-00:08:02,896 --> 00:08:03,056 [Speaker 0]
+00:07:03,420 --> 00:07:06,860 [Speaker 0]
+That's, that's not a major thing. Okay. Okay. 
+
+00:07:08,380 --> 00:07:08,500 [Speaker 0]
+Cool. 
+
+00:07:10,480 --> 00:07:10,680 [Speaker 0]
+Done? 
+
+00:07:11,060 --> 00:07:11,160 [Speaker 1]
 Yeah. 
 
-00:08:03,156 --> 00:08:05,016 [Speaker 1]
-Referral, create a copy of this sheet- 
+00:07:11,580 --> 00:07:14,980 [Speaker 0]
+Thanks. Uh, ping me once you have it or share it over here. 
 
-00:08:05,356 --> 00:08:05,576 [Speaker 0]
-Mm-hmm. 
+00:07:14,980 --> 00:07:16,000 [Speaker 1]
+Yeah, I'll definitely send it to you. 
 
-00:08:05,576 --> 00:08:11,136 [Speaker 1]
--where you will update the banking and lending, and this, this will automatically get sub-- get updated. 
+00:07:16,960 --> 00:07:17,020 [Speaker 0]
+Okay, cool. 
 
-00:08:12,096 --> 00:08:12,316 [Speaker 0]
+00:07:17,020 --> 00:07:17,160 [Speaker 1]
 Okay. 
 
-00:08:12,876 --> 00:08:13,056 [Speaker 1]
-Yeah. 
+00:07:19,360 --> 00:07:19,520 [Speaker 1]
+Bye. 
 
-00:08:13,336 --> 00:08:13,556 [Speaker 0]
-Okay. 
-
-00:08:18,276 --> 00:08:18,576 [Speaker 1]
-Hmm. Hmm. 
-
-00:08:18,576 --> 00:08:18,916 [Speaker 0]
-Hmm. Okay. 
-
-00:08:19,516 --> 00:08:21,116 [Speaker 1]
-Cool. Yeah, this is good. 
-
-00:08:24,336 --> 00:08:24,956 [Speaker 1]
-Thank you again. 
-
-00:08:24,956 --> 00:08:29,396 [Speaker 0]
-Thank you. Thank you, Rajesh. So it's meeting with Sanjay is in one hour, right? Okay. I'll try. 
-
-00:08:31,976 --> 00:08:36,296 [Speaker 1]
-That's fine. You can try or you can, like, share whatever we have, we can share. 
-
-00:08:36,656 --> 00:08:37,196 [Speaker 0]
-Yeah. Okay. 
-
-00:08:37,316 --> 00:08:40,856 [Speaker 1]
-And then, like, that you can, uh, share and update later. 
-
-00:08:41,276 --> 00:08:41,596 [Speaker 0]
-Okay. 
-
-00:08:43,296 --> 00:08:45,096 [Speaker 0]
-Will you be there or, like, you can't then? 
-
-00:08:47,576 --> 00:08:49,056 [Speaker 1]
-I, I will be there most likely. 
-
-00:08:49,136 --> 00:08:49,396 [Speaker 0]
-Okay. 
-
-00:08:53,016 --> 00:08:53,896 [Speaker 1]
-Yeah. Bye. 
-
-00:08:53,896 --> 00:09:05,996 [Speaker 0]
-Bye. [notification tone chiming]
+00:07:20,620 --> 00:07:26,660 [Speaker 0]
+Bye. Thank you. [notification tone chiming]
